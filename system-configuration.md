@@ -6,3 +6,5 @@ Shell
 > git config --global user.email "yourname@email.com"
 > git config --global init.defaultBranch main
 ```
+
+> You can always change these configs later if you desire by retyping the same commands with a new name or email address.
